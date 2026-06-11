@@ -247,3 +247,5 @@ if __name__ == "__main__":
     app.run(debug=True)
 
 # Cambio de prueba en la rama shelsy-rama1
+
+# Nuevo cambio punto 3.4 desde VS local
